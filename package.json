@@ -1,0 +1,12 @@
+{
+  "name": "request-rush",
+  "private": true,
+  "description": "Multiplayer office game for the Axios vs. fetch vs. TanStack Query talk",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

@@ -1,0 +1,17 @@
+# Dependencies (reinstalled with npm install)
+node_modules/
+
+# Wrangler local state and build output
+.wrangler/
+
+# Local secrets: never commit these
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
